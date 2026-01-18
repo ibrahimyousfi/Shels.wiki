@@ -1,1 +1,7 @@
-sidebar
+* [[Home]]
+* [[Architecture]]
+* [[Features]]
+* [[Installation]]
+* [[Comparison]]
+* [[Hackathon]]
+* [[Use-Cases]]
