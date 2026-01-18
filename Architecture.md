@@ -113,6 +113,14 @@ Complete technical architecture documentation demonstrating advanced implementat
 └───────────────────────────────────────────────────────────────────────────────┘
 ```
 
+**Key Components:**
+- **Extended Context**: Analyzes entire codebases in one pass (10,000+ files) - **Technical Mastery**
+- **Marathon Agent**: Autonomous operation with Thought Signatures (24/7) - **Strategic Track Implementation**
+- **Business Impact**: Unique feature connecting code to business metrics - **Innovation**
+- **Advanced Reasoning**: Multi-step reasoning chains for transparency - **Technical Excellence**
+
+📖 **For a simplified overview, see the [README](https://github.com/ibrahimyousfi/Shels#readme)**
+
 ---
 
 ## Detailed Component Flow
